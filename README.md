@@ -24,5 +24,13 @@ timecore.exe fmt -2147483648
 - `no_truncation`: era dates [1970,2100] must store loss-free.
 - `year_range:1970:2100`: POSIX-era requirement.
 
+## Scope & Reproducibility
+
+This repository is intentionally **not the complete internal research artifact**. It contains the public reference implementation, raw oracle data, and the material required to reproduce the published behavior independently.
+
+The public result is fully reproducible from the contents of this repository; omitted material is not required to reproduce the Y2K38 boundary behavior shown here.
+
+If you are researching this problem, need additional context, or want help reproducing or extending the experiment, please contact me through GitHub. I’ll be happy to help. :P
+
 ## License
 MIT / Public Domain — pure algorithmic reference.
